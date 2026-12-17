@@ -1,0 +1,9 @@
+{
+  "title": "FX Halftone with Noise",
+  "description": "This interactive WebGL tool enables users to visualize and manipulate 3D models in real-time, enhancing design workflows and user engagement.",
+  "language": "en",
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": true
+  }
+}
