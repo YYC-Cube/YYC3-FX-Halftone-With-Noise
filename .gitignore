@@ -46,7 +46,7 @@ build/
 .env*
 vite.config.*.timestamp-*
 *-debug.log*
-logs/
+/logs/
 *.log
 .claude-replay.*
 .tmp-*
