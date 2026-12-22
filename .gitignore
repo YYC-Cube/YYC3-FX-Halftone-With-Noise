@@ -57,3 +57,4 @@ vite.config.*.timestamp-*
 # beside it.
 /.plugins/
 /.opencode-skills/
+coverage/

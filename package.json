@@ -8,7 +8,8 @@
     "dev": "vite --config vite.figma.config.ts",
     "preview": "vite preview --config vite.figma.config.ts",
     "format": "oxfmt",
-    "test": "vitest run"
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
