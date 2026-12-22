@@ -21,6 +21,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-61%25-green)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 基于 WebGL（three.js）的半调网点 + 噪声视觉效果生成器：实时调参预览，支持形状模式切换与 PNG / JPEG / SVG 多格式导出，并可生成 React / HTML 嵌入代码。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
