@@ -330,7 +330,6 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const unsubscribe = i18nEngine.subscribe((next) => setLocaleState(next))
     const dispose = installRuntime()
-    setLocaleState(i18nEngine.getLocale())
     return () => {
       unsubscribe()
       dispose()
