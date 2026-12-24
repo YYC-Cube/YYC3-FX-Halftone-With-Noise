@@ -35,7 +35,7 @@ export const LOCALE_LABELS: Record<string, string> = {
   en: 'English',
 }
 const STORAGE_KEY = 'yyc3.i18n.locale'
-const ATTR_NAMES = ['placeholder', 'aria-label', 'title', 'alt'] as const
+const ATTR_NAMES = ['placeholder', 'alt'] as const
 const SKIP_SELECTOR = 'script,style,noscript,code,pre,textarea,[data-yyc3-no-i18n]'
 
 function readStoredLocale(): Locale {
@@ -170,7 +170,7 @@ function processSubtree(root: Node): void {
   const element = root as Element
   if (element.closest(SKIP_SELECTOR)) return
   translateElementAttributes(element)
-  element.querySelectorAll('[placeholder],[aria-label],[title],[alt]').forEach((node) => {
+  element.querySelectorAll('[placeholder],[alt]').forEach((node) => {
     translateElementAttributes(node)
   })
   const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT)
