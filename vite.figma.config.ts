@@ -9,13 +9,13 @@ import {
 import path from 'node:path'
 import { readFileSync } from 'node:fs'
 
-import siteConfiguration from './.figma/make/site.json'
-import packageAliases from './.figma/make/migrated-package-aliases.json'
+import siteConfiguration from './site.config.json'
+import packageAliases from './package-aliases.config.json'
 import userConfig from './vite.config'
 
 const FIGMA_ASSET_PREFIX = 'figma:asset/'
-const ASSET_FILENAME_ALIASES_PATH = '.figma/make/asset-filename-aliases.json'
-const SOURCE_PATH_ALIASES_PATH = '.figma/make/source-path-aliases.json'
+const ASSET_FILENAME_ALIASES_PATH = 'asset-filename-aliases.config.json'
+const SOURCE_PATH_ALIASES_PATH = 'source-path-aliases.config.json'
 
 function loadAssetFilenameAliases(): Record<string, string> {
   let contents: string

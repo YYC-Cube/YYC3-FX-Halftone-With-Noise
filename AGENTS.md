@@ -15,4 +15,4 @@ are reflected through hot reload.
 
 ## Project Guidelines
 
-Read and always follow the instructions in the [project guidelines](guidelines/Guidelines.md) unless the user requests otherwise.
+Read and always follow the instructions in the [project guidelines](docs/YYC3-项目规范-设计指导.md) unless the user requests otherwise.
