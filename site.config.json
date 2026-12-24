@@ -1,9 +1,12 @@
 {
-  "title": "FX Halftone with Noise",
-  "description": "This interactive WebGL tool enables users to visualize and manipulate 3D models in real-time, enhancing design workflows and user engagement.",
-  "language": "en",
+  "title": "YYC³ 噪点半调特效工具",
+  "description": "交互式 WebGL 特效工具，实时可视化与调整半调噪点与三维模型效果。",
+  "language": "zh-CN",
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": true
+  },
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
